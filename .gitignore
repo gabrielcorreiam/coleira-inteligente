@@ -1,0 +1,23 @@
+.pio/
+.vscode/
+*.kicad_prl
+*-backups/
+.history/
+*.lck
+__pycache__/
+
+# Arquivos de projeto e fabricação da placa: não publicar
+*.kicad_*
+fp-lib-table
+hardware/
+*.gbr
+*.drl
+*.zip
+
+# Código: não publicar
+firmware/
+simulacao/
+*.cpp
+*.h
+*.ino
+*.py
